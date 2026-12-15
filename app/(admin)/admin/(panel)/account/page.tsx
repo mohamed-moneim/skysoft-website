@@ -3,7 +3,7 @@ import { ChangePasswordForm, NewAdminForm } from "@/components/admin/AccountForm
 import { DeleteButton } from "@/components/admin/ui";
 import { requireAdmin } from "@/lib/auth";
 import { query } from "@/lib/db";
-import { deleteUserAction } from "../../actions";
+import { deleteUserAction } from "@/app/(admin)/admin/actions";
 
 export default async function AccountPage() {
   const s = await requireAdmin();

@@ -5,7 +5,7 @@ import { DeleteButton } from "@/components/admin/ui";
 import { requireAdmin } from "@/lib/auth";
 import { query } from "@/lib/db";
 import { formatDate } from "@/lib/i18n";
-import { deletePostAction } from "../../actions";
+import { deletePostAction } from "@/app/(admin)/admin/actions";
 
 type Row = { id: number; slug: string; title: string; author: string; status: string; published_at: string; is_sample: boolean };
 

@@ -6,7 +6,7 @@ import { DeleteButton } from "@/components/admin/ui";
 import { requireFullAdmin } from "@/lib/auth";
 import { query } from "@/lib/db";
 import type { CaseStudy } from "@/lib/data";
-import { deleteCaseStudyAction } from "../../actions";
+import { deleteCaseStudyAction } from "@/app/(admin)/admin/actions";
 
 export default async function CaseStudiesAdmin({ searchParams }: { searchParams: Promise<{ saved?: string; deleted?: string }> }) {
   await requireFullAdmin();

@@ -6,7 +6,7 @@ import { DeleteButton } from "@/components/admin/ui";
 import { requireFullAdmin } from "@/lib/auth";
 import { query } from "@/lib/db";
 import type { Client } from "@/lib/data";
-import { deleteClientAction } from "../../actions";
+import { deleteClientAction } from "@/app/(admin)/admin/actions";
 
 export default async function ClientsAdmin({ searchParams }: { searchParams: Promise<{ saved?: string; deleted?: string }> }) {
   await requireFullAdmin();

@@ -4,7 +4,7 @@ import { DeleteButton } from "@/components/admin/ui";
 import { requireFullAdmin } from "@/lib/auth";
 import { getBriefLabels } from "@/lib/data";
 import { query } from "@/lib/db";
-import { deleteMessageAction, toggleMessageReadAction } from "../../actions";
+import { deleteMessageAction, toggleMessageReadAction } from "@/app/(admin)/admin/actions";
 
 type Msg = { id: number; name: string; email: string; phone: string | null; message: string; locale: string; is_read: boolean; created_at: Date; is_sample: boolean; company: string | null; services: string | null; budget: string | null; timeline: string | null };
 

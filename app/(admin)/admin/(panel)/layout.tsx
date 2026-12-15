@@ -1,7 +1,7 @@
 import Sidebar from "@/components/admin/Sidebar";
 import { requireAdmin } from "@/lib/auth";
 import { queryOne } from "@/lib/db";
-import { logoutAction } from "../actions";
+import { logoutAction } from "@/app/(admin)/admin/actions";
 
 export default async function PanelLayout({ children }: { children: React.ReactNode }) {
   const s = await requireAdmin();

@@ -1,6 +1,6 @@
 "use client";
 
-import { loginAction, type FormState } from "../actions";
+import { loginAction, type FormState } from "@/app/(admin)/admin/actions";
 import { Alert, Field, SubmitButton, inputCls, useFormAction } from "@/components/admin/ui";
 
 export default function LoginForm() {

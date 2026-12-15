@@ -3,7 +3,7 @@ import PageTitle from "@/components/admin/PageTitle";
 import { CopyUrlButton, MediaDeleteButton, MediaUploader } from "@/components/admin/MediaTools";
 import { requireAdmin } from "@/lib/auth";
 import { listMedia } from "@/lib/media";
-import { deleteMediaAction } from "../../actions";
+import { deleteMediaAction } from "@/app/(admin)/admin/actions";
 
 const kb = (b: number) => (b > 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)} MB` : `${Math.round(b / 1024)} KB`);
 
